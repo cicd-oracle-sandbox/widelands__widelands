@@ -1,0 +1,4 @@
+upstream: https://github.com/widelands/widelands
+commit: f06071dd64d1a068edd9da2a457da0eb46f9879d
+license: GPL-2.0
+Unmodified snapshot except that .github/workflows was emptied.
